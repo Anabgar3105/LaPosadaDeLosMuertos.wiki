@@ -1,5 +1,3 @@
-## 2. Índice
-
 1.  [Introducción](#introducción)
 2.  [Flujo Principal de la Aplicación](#flujo-principal)
     * [Pantalla de Inicio](#pantalla-de-inicio)
