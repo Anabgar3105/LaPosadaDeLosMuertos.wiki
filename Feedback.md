@@ -12,20 +12,20 @@
 ## 2. Documentación del Código
 **Valoración:** ⭐⭐⭐⭐⭐
 
-* **Análisis:** Se observa que se ha ejecutado correctamente la herramienta `dart doc`, ya que la carpeta `/docs/api` está presente y llena de contenido generado (HTML, JSON, etc.). Esto demuestra que el código ha sido comentado y la documentación técnica está lista.
-* **Comentarios:** La existencia de clases bien definidas como `BarModel.dart` y `CrearPedidoView.dart` facilita la comprensión de la arquitectura. Buen trabajo generando la API.
+* **Análisis:** Se ha ejecutado correctamente la herramienta `dart doc`, ya que la carpeta `/docs/api` está presente y llena de contenido generado (HTML, JSON, etc.). Esto demuestra que el código ha sido comentado y la documentación técnica está lista.
+* **Comentarios:** Las clases como `BarModel.dart` y `CrearPedidoView.dart` están muy bien definidas y facilita la comprensión de la arquitectura. Buen trabajo generando la API.
 
 ## 3. Experiencia de Usuario: Tooltips y Validaciones
 **Valoración:** ⭐⭐⭐⭐⭐
 
 * **Validaciones:** Según el manual y el código revisado, la aplicación valida correctamente que el número de mesa sea mayor a 0 y no esté duplicado, impidiendo errores de lógica en el negocio.
-* **Feedback:** El sistema avisa al usuario mediante mensajes (Snackbars/Avisos) cuando ocurre un error, lo cual cumple perfectamente con el requisito de dar feedback visual sin bloquear la experiencia.
+* **Feedback:** El sistema avisa al usuario mediante mensajes (Snackbars/Avisos) cuando ocurre un error, ofreciendo un feedback visual sin bloquear la experiencia.
 
 ## 4. Manual de Usuario 
 **Valoración:** ⭐⭐⭐⭐⭐
 
-* **Estructura:** El manual es sobresaliente. Cumple estrictamente con la paginación solicitada (Portada, Índice con enlaces, Explicación, FAQ y Contacto en páginas separadas o secciones claras).
-* **Contenido:** Las explicaciones son directas y fáciles de entender. Me ha gustado especialmente el detalle de incluir una tabla con imágenes/capturas en la sección de "Resumen del pedido", ya que facilita mucho el seguimiento de los pasos.
+* **Estructura:** El manual está muy bien elaborado. Cumple con la paginación solicitada (Portada, Índice con enlaces, Explicación, FAQ y Contacto en secciones claras).
+* **Contenido:** Las explicaciones son directas y fáciles de entender. Me ha gustado especialmente el detalle de incluir una tabla con imágenes/capturas en la sección de "Resumen del pedido", ya que facilita mucho el seguimiento de los pasos y flujo de la aplicación.
 * **Accesibilidad:** El índice con hipervínculos funciona correctamente, lo que agiliza la navegación por la documentación.
 
 ## 5. Guía de Despliegue 
