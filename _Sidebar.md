@@ -1,5 +1,3 @@
-![Logo](https://github.com/anabgar3105/laposadadelosmuertos/blob/main/assets/images/logo.png?raw=true)
-
 # 🍺 Menú Principal
 
 * [🏠 Inicio](Home)
