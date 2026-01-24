@@ -1,17 +1,18 @@
 # 🍺 Menú Principal
 
 * [🏠 Inicio](Home)
-* [📖 Manual de Usuario](manual-usuario)
-* [🚀 Guía de Despliegue](guia_de_despliegue)
+* [📋 Portada](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Portada)
+* [📂 Índice](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/%C3%8Dndice)
+* [📖 Explicación de la aplicación](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n)
+* [🚀 Guía de Despliegue](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Gu%C3%ADa-de-despliegue)
+* [📞 Contacto y Soporte](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Contacto-y-Soporte)
 
 ---
 
-# 📝 Documentación
+# 📝 [Feedback](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Feedback)
 
-* [⚙️ API Docs](https://anabgar3105.github.io/laposadadelosmuertos/docs/api/index.html)
-* [📋 Feedback](Feedback)
-    * [Feedback Silvia](feedback_silvia_garcia)
-    * [Feedback Javi](feedback_javier_gonzalez)
+* [Feedback Silvia](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Feedback#-feedback-de-la-pr%C3%A1ctica---silvia-garc%C3%ADa-bouza)
+* [Feedback Javi](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Feedback#-feedback-de-la-pr%C3%A1ctica---javier-gonz%C3%A1lez-prados)
 
 ---
 
