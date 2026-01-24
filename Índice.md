@@ -1,5 +1,5 @@
 *  [📖 Explicación de la aplicación](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Contacto-y-Soporte)
 *  [🚀 Guía de despliegue](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Gu%C3%ADa-de-despliegue)
-*  [📞 Contacto y Soporte](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Contacto-y-Soporte)
 *  [❓ Preguntas Frecuentes (FAQ)](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Preguntas-Frecuentes-(FAQ))
+*  [📞 Contacto y Soporte](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Contacto-y-Soporte)
 *  [📝 Feedback](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/wiki/Feedback)
